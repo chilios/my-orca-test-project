@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gifford Family Bakery | Fresh Bread, Cakes & Takeaways in Mid Ennerdale</title>
+<meta name="description" content="Gifford Family Bakery in Mid Ennerdale, Johannesburg. Fresh bread, rolls, cakes, bunny chows and takeaway meals baked daily since 2017. Call or WhatsApp to order ahead.">
+<meta name="theme-color" content="#2F4A3C">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Gifford Family Bakery">
+<meta property="og:description" content="Freshly made with love since 2017. Bread, cakes, bunny chows and takeaways in Mid Ennerdale, Johannesburg.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:image" content="assets/mr-mrs-tiered-cake.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232F4A3C'/%3E%3Cpath d='M10 20c0-5 3-9 6-9s6 4 6 9-3 2.5-6 2.5S10 25 10 20z' fill='%23D4AE4A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Gifford Family Bakery",
+  "description": "Family bakery and takeaway serving fresh bread, cakes, bunny chows and meals in Mid Ennerdale, Johannesburg.",
+  "foundingDate": "2017",
+  "telephone": ["+27743684476", "+27703264269"],
+  "email": "giffordsfamilycakes@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "69 James Street",
+    "addressLocality": "Mid Ennerdale",
+    "addressRegion": "Gauteng",
+    "addressCountry": "ZA"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "06:00",
+      "closes": "15:00"
+    }
+  ],
+  "servesCuisine": ["Bakery", "Takeaway"],
+  "priceRange": "R",
+  "sameAs": ["https://wa.me/27743684476"]
+}
+</script>
+<style>
+  :root{
+    color-scheme: light;
+    --cream: #F3E8D2;
+    --cream-deep: #EADFC2;
+    --forest: #2F4A3C;
+    --forest-deep: #1F3328;
+    --gold: #B8902A;
+    --gold-deep: #8E6D1C;
+    --brown: #4A3018;
+    --red: #B5433A;
+    --ink: var(--brown);
+    --surface: var(--cream);
+    --surface-2: var(--cream-deep);
+    --line: rgba(74,48,24,0.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      color-scheme: dark;
+      --ink: #EFE3C8;
+      --surface: #1C150C;
+      --surface-2: #241B10;
+      --line: rgba(239,227,200,0.16);
+      --gold: #D4AE4A;
+      --forest: #3C5F4D;
+    }
+  }
+  :root[data-theme="dark"]{
+    color-scheme: dark;
+    --ink: #EFE3C8;
+    --surface: #1C150C;
+    --surface-2: #241B10;
+    --line: rgba(239,227,200,0.16);
+    --gold: #D4AE4A;
+    --forest: #3C5F4D;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0; padding:0; background:var(--surface); color:var(--ink);}
+  :root{
+    padding-top:env(safe-area-inset-top,0px);
+    padding-bottom:env(safe-area-inset-bottom,0px);
+    --header-offset: calc(env(safe-area-inset-top,0px) + 84px);
+  }
+  html{scroll-padding-top:var(--header-offset); scroll-behavior:smooth;}
+  body{font-family:"Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size:17px; line-height:1.6;}
+  body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:50; background:var(--surface);}
+  h1,h2,h3{font-family:"Playfair Display", Georgia, serif; font-weight:600; line-height:1.1; margin:0;}
+  .script{font-family:"Dancing Script", cursive; font-weight:700;}
+  a{color:inherit;}
+  .wrap{max-width:1060px; margin:0 auto; padding:0 24px;}
+  :focus-visible{outline:3px solid var(--gold); outline-offset:3px;}
+  [id]{scroll-margin-top:var(--header-offset);}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation:none!important; transition:none!important;}
+  }
+
+  /* ===== Header ===== */
+  header{position:sticky; top:env(safe-area-inset-top,0px); z-index:40; background:var(--surface); border-bottom:2px solid var(--line);}
+  .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; flex-wrap:wrap;}
+  .mark{display:flex; align-items:center; gap:10px; font-size:1.5rem; color:var(--forest);}
+  .mark svg{flex:none;}
+  .nav-links{list-style:none; display:flex; gap:26px; margin:0; padding:0; align-items:center;}
+  .nav-links a{text-decoration:none; font-size:0.95rem; font-weight:500; color:var(--ink);}
+  .nav-links a:hover{color:var(--forest);}
+  .nav .cta{background:var(--forest); color:var(--cream); padding:10px 20px; border-radius:20px; font-weight:600; text-decoration:none;}
+  .nav .cta:hover{background:var(--forest-deep);}
+  .menu-toggle{display:none; background:transparent; border:2px solid var(--forest); color:var(--forest); border-radius:10px; padding:8px 12px; font:inherit; font-size:0.9rem; font-weight:600; cursor:pointer; margin-left:auto;}
+  .menu-toggle:hover{background:var(--surface-2);}
+  .nav-actions{display:flex; align-items:center; gap:12px;}
+  @media (max-width:760px){
+    .mark{order:1;}
+    .menu-toggle{display:inline-flex; align-items:center; gap:8px; order:2; margin-left:auto;}
+    .nav .cta{padding:9px 16px; font-size:0.88rem; order:3;}
+    .nav-links{display:none; width:100%; flex-direction:column; align-items:flex-start; gap:0; padding-top:8px; border-top:1px solid var(--line); order:4;}
+    .nav-links.open{display:flex;}
+    .nav-links li{width:100%;}
+    .nav-links a{display:block; padding:12px 0; width:100%;}
+  }
+
+  /* ===== Hero ===== */
+  .hero{padding:52px 0 58px; border-bottom:2px solid var(--line); background:var(--surface);}
+  .hero-stage{display:flex; align-items:center; justify-content:center; gap:10px; text-align:center;}
+  .badge-col{display:flex; flex-direction:column; align-items:center; max-width:420px;}
+  .est-tag{font-family:"Work Sans",sans-serif; font-size:0.72rem; letter-spacing:0.06em; color:var(--gold-deep); margin-bottom:6px;}
+  .badge-graphic{position:relative; width:min(320px, 100%);}
+  .badge-graphic svg{display:block; width:100%; height:auto;}
+  .badge-text{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding-bottom:18px; pointer-events:none;}
+  .ribbon{background:var(--forest-deep); color:var(--cream); font-family:"Playfair Display",serif; font-weight:600; font-size:0.95rem; letter-spacing:0.04em; padding:8px 26px; border-radius:3px; margin-top:-10px; position:relative;}
+  .tagline-row{display:flex; justify-content:space-between; width:100%; max-width:560px; margin:22px auto 0; font-size:0.9rem; font-weight:600; color:var(--forest);}
+  @media (max-width:560px){ .tagline-row{flex-direction:column; gap:6px; text-align:center;} }
+  .hero p.lede{max-width:50ch; margin:26px auto 0; font-size:1.08rem; opacity:0.88; text-align:center;}
+  .btn-row{display:flex; gap:14px; flex-wrap:wrap; justify-content:center;}
+  .btn{display:inline-block; padding:13px 24px; border-radius:22px; text-decoration:none; font-weight:600; font-size:0.96rem; border:2px solid var(--forest);}
+  .btn-primary{background:var(--forest); color:var(--cream); border-color:var(--forest-deep);}
+  .btn-primary:hover{background:var(--forest-deep);}
+  .btn-ghost{background:transparent; color:var(--forest);}
+  .btn-ghost:hover{background:var(--surface-2);}
+  .hero .btn-row{margin-top:26px;}
+
+  /* ===== Gallery ===== */
+  .gallery{padding:60px 0; border-bottom:2px solid var(--line); background:var(--surface-2);}
+  .gallery h2{font-size:1.9rem; color:var(--forest);}
+  .gallery .sub{opacity:0.78; margin:6px 0 28px;}
+  .gallery-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:18px;}
+  .gallery-item{margin:0; background:var(--surface); border:1px solid var(--line); border-radius:10px; overflow:hidden;}
+  .gallery-item img{display:block; width:100%; height:200px; object-fit:cover;}
+  .gallery-item figcaption{padding:10px 12px; font-size:0.85rem; opacity:0.78;}
+
+  /* ===== Story ===== */
+  .story{padding:64px 0; border-bottom:2px solid var(--line);}
+  .story-grid{display:grid; grid-template-columns:200px 1fr; gap:40px;}
+  @media (max-width:700px){ .story-grid{grid-template-columns:1fr;} }
+  .story h2{font-size:1.9rem; color:var(--forest);}
+  .story blockquote{margin:22px 0 0; padding-left:20px; border-left:4px solid var(--gold); font-family:"Playfair Display", serif; font-style:italic; font-size:1.2rem; font-weight:500; line-height:1.4;}
+  .story blockquote cite{display:block; margin-top:10px; font-family:"Work Sans", sans-serif; font-style:normal; font-size:0.88rem; opacity:0.65;}
+
+  /* ===== Price list ===== */
+  .menu{padding:64px 0 48px; border-bottom:2px solid var(--line); background:var(--surface-2);}
+  .menu h2{font-size:1.9rem; margin-bottom:6px; color:var(--forest);}
+  .menu .sub{opacity:0.78; max-width:54ch; margin:0 0 36px;}
+  .menu-cols{display:grid; grid-template-columns:1fr 1fr; gap:40px 48px;}
+  @media (max-width:700px){ .menu-cols{grid-template-columns:1fr;} }
+  .menu-group h3{font-size:1.1rem; font-weight:600; margin-bottom:14px; padding-bottom:8px; border-bottom:2px solid var(--gold); color:var(--gold-deep);}
+  .menu-item{display:flex; justify-content:space-between; gap:16px; padding:11px 0; border-bottom:1px dashed var(--line);}
+  .menu-group .menu-item:last-child{border-bottom:none;}
+  .menu-item .name{font-weight:500;}
+  .menu-item .desc{display:block; font-size:0.85rem; opacity:0.68; font-weight:400; margin-top:2px;}
+  .menu-item .price{white-space:nowrap; font-variant-numeric:tabular-nums; font-weight:600; color:var(--red);}
+  .menu-note{margin-top:30px; font-size:0.9rem; opacity:0.75;}
+
+  /* ===== Takeaway ===== */
+  .combo-cell .tag{display:block; font-size:0.72rem; color:var(--forest); font-weight:700; margin-top:3px;}
+  .combo-strip{margin-top:40px; background:var(--surface); border:2px solid var(--line); border-radius:16px; padding:22px 24px;}
+  .combo-strip h3{font-size:1.2rem; color:var(--forest); margin-bottom:14px; text-align:center;}
+  .combo-row{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:14px;}
+  .combo-cell{text-align:center; font-size:0.88rem; padding:12px 10px; background:var(--surface-2); border-radius:10px; border:1px solid var(--line);}
+  .combo-cell .combo-name{display:block; font-weight:600; margin-bottom:4px;}
+  .combo-cell .combo-price{font-weight:700; color:var(--red);}
+  .takeaway{padding:64px 0; border-bottom:2px solid var(--line); background:var(--surface);}
+  .takeaway h2{color:var(--forest); font-size:1.9rem;}
+  .takeaway .sub{opacity:0.78; margin:6px 0 30px; max-width:56ch;}
+  .takeaway-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:40px 48px;}
+  @media (max-width:760px){ .takeaway-grid{grid-template-columns:1fr;} }
+  .sec-label{font-size:1.1rem; color:var(--gold-deep); margin-bottom:14px;}
+  .bunny-list{display:flex; flex-direction:column; gap:2px;}
+  .bunny-item{display:flex; align-items:flex-start; gap:14px; padding:9px 0; border-bottom:1px dashed var(--line);}
+  .bunny-item:last-child{border-bottom:none;}
+  .bunny-num{flex:none; width:26px; height:26px; border-radius:50%; background:var(--forest); color:var(--cream); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; margin-top:1px;}
+  .bunny-item .name{flex:1; font-weight:600;}
+  .bunny-item .desc{display:block; font-size:0.8rem; opacity:0.68; font-weight:400; margin-top:3px;}
+  .bunny-item .price{font-weight:600; color:var(--red); white-space:nowrap;}
+  .side-group{margin-bottom:20px;}
+  .side-group h4{font-family:"Playfair Display", serif; font-weight:600; font-size:0.98rem; color:var(--gold-deep); margin:0 0 8px; padding-bottom:5px; border-bottom:2px solid var(--gold);}
+  .side-item{display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px dashed var(--line); font-size:0.93rem;}
+  .side-group .side-item:last-child{border-bottom:none;}
+  .side-item .price{font-weight:600; color:var(--red);}
+
+  /* ===== Visit ===== */
+  .visit{padding:64px 0; border-bottom:2px solid var(--line);}
+  .visit-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px;}
+  @media (max-width:700px){ .visit-grid{grid-template-columns:1fr;} }
+  .visit h2{font-size:1.9rem; margin-bottom:18px; color:var(--forest);}
+  .detail-row{display:flex; gap:16px; padding:14px 0; border-top:1px solid var(--line);}
+  .detail-row:last-child{border-bottom:1px solid var(--line);}
+  .detail-row .label{flex:none; width:100px; font-size:0.85rem; opacity:0.65; padding-top:1px;}
+  .detail-row .value{font-weight:600;}
+  .order-box{background:var(--forest); color:var(--cream); padding:28px; border-radius:16px; border:2px solid var(--forest-deep);}
+  .order-box h3{font-size:1.25rem; margin-bottom:10px; color:var(--cream);}
+  .order-box p{opacity:0.92; margin:0 0 18px; font-size:0.95rem;}
+  .order-box .btn-primary{background:var(--gold); border-color:var(--gold-deep); color:var(--forest-deep);}
+  .order-box .btn-primary:hover{background:var(--gold-deep); color:var(--cream);}
+  .order-box .btn-ghost{border-color:var(--cream); color:var(--cream);}
+  .order-box .btn-ghost:hover{background:rgba(243,232,210,0.15);}
+
+  /* ===== Footer ===== */
+  footer{padding:36px 0 48px; background:var(--forest); color:var(--cream);}
+  .foot-grid{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;}
+  .foot-grid .mark{font-size:1.3rem; color:var(--cream);}
+  footer p{margin:0; font-size:0.85rem; color:var(--cream); opacity:0.78;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="mark">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" focusable="false">
+        <circle cx="13" cy="13" r="12" fill="var(--forest)"/>
+        <path d="M8 16c0-4 2.3-7 5-7s5 3 5 7-2.3 2-5 2-5 2-5-2z" fill="var(--gold)"/>
+      </svg>
+      <span class="script">Gifford Family Bakery</span>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span aria-hidden="true">☰</span> Menu
+    </button>
+    <ul class="nav-links" id="site-nav">
+      <li><a href="#menu">Price List</a></li>
+      <li><a href="#takeaway">Takeaway</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+    </ul>
+    <a class="cta" href="#order">Order Ahead</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-stage">
+      <div class="badge-col">
+        <div class="est-tag">EST. 2017</div>
+        <div class="badge-graphic">
+          <svg viewBox="0 0 320 190" aria-hidden="true" focusable="false" style="overflow:visible;">
+            <path d="M60 30c-20 0-35 15-30 32-18 4-22 28-4 34-10 16 4 36 26 32 4 16 24 24 40 14 16 10 36 2 40-14 22 4 36-16 26-32 18-6 14-30-4-34 5-17-10-32-30-32-8-10-22-12-32-6-10-6-24-4-32 6z" fill="var(--forest)"/>
+          </svg>
+          <div class="badge-text">
+            <span class="script" style="color:var(--gold); font-size:2.2rem; display:block; line-height:1.05;">Gifford Family</span>
+            <span class="script" style="color:var(--gold); font-size:2.6rem; display:block; margin-top:-4px; line-height:1;">Bakery</span>
+          </div>
+        </div>
+        <div class="ribbon">&amp; Takeaways</div>
+        <div style="margin-top:10px; font-size:0.85rem; letter-spacing:0.05em; color:var(--forest); font-weight:600;">Daily Fresh &amp; Tasty</div>
+      </div>
+    </div>
+    <div class="tagline-row">
+      <span>Freshly made with love</span>
+      <span>Good food, good mood</span>
+    </div>
+    <p class="lede">Since 2017, the Gifford family has hand-shaped every loaf and iced every cake right here in Mid Ennerdale. Bread's out by sunrise — pastries and cakes all day.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="#order">Order Ahead</a>
+      <a class="btn btn-ghost" href="#menu">See Price List</a>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <h2>From Our Oven</h2>
+    <p class="sub">A few of our recent cakes and takeaway orders.</p>
+    <div class="gallery-grid">
+      <figure class="gallery-item"><picture><source srcset="assets/mr-mrs-tiered-cake.avif" type="image/avif"><source srcset="assets/mr-mrs-tiered-cake.webp" type="image/webp"><img src="assets/mr-mrs-tiered-cake.jpg" alt="Mr &amp; Mrs tiered celebration cake" loading="lazy" decoding="async" width="591" height="604"></picture><figcaption>Mr &amp; Mrs tiered celebration cake</figcaption></figure>
+      <figure class="gallery-item"><picture><source srcset="assets/custom-birthday-cake.avif" type="image/avif"><source srcset="assets/custom-birthday-cake.webp" type="image/webp"><img src="assets/custom-birthday-cake.jpg" alt="Custom birthday cake" loading="lazy" decoding="async" width="591" height="604"></picture><figcaption>Custom birthday cake</figcaption></figure>
+      <figure class="gallery-item"><picture><source srcset="assets/two-tier-floral-cake.avif" type="image/avif"><source srcset="assets/two-tier-floral-cake.webp" type="image/webp"><img src="assets/two-tier-floral-cake.jpg" alt="Two-tier floral celebration cake" loading="lazy" decoding="async" width="456" height="599"></picture><figcaption>Two-tier floral celebration cake</figcaption></figure>
+      <figure class="gallery-item"><picture><source srcset="assets/holy-bible-cake.avif" type="image/avif"><source srcset="assets/holy-bible-cake.webp" type="image/webp"><img src="assets/holy-bible-cake.jpg" alt="Custom Holy Bible themed cake" loading="lazy" decoding="async" width="456" height="599"></picture><figcaption>Custom Holy Bible themed cake</figcaption></figure>
+      <figure class="gallery-item"><picture><source srcset="assets/burger-and-chips-takeaway.avif" type="image/avif"><source srcset="assets/burger-and-chips-takeaway.webp" type="image/webp"><img src="assets/burger-and-chips-takeaway.jpg" alt="Burger and chips takeaway" loading="lazy" decoding="async" width="638" height="375"></picture><figcaption>Burger and chips takeaway</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div><h2>Our Story</h2></div>
+    <div>
+      <p>Gifford Family Bakery opened its doors in Mid Ennerdale in 2017, and we've baked fresh, from scratch, every single day since. No shortcuts, no mixes from a box — just flour, time, and a family that still argues about whose cinnamon bun recipe is best.</p>
+      <p>Everything on our counter is made that morning, which means some days we sell out early. We think that's a feature, not a bug.</p>
+      <blockquote>
+        "A loaf should taste like someone made it for you, not for a shelf."
+        <cite>— The Gifford Family</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2>Price List</h2>
+    <p class="sub">Baked fresh daily. Call or WhatsApp ahead to reserve anything on the list.</p>
+    <div class="menu-cols">
+      <div>
+        <div class="menu-group">
+          <h3>Breads &amp; Rolls</h3>
+          <div class="menu-item"><span class="name">White &amp; Brown Bread<span class="desc">Bulk price R10</span></span><span class="price">R11</span></div>
+          <div class="menu-item"><span class="name">Hotdogs &amp; Burger Rolls</span><span class="price">R26 a dozen</span></div>
+          <div class="menu-item"><span class="name">Chelsea Buns, singles</span><span class="price">R9 each</span></div>
+          <div class="menu-item"><span class="name">Scones, 6 pack</span><span class="price">R18</span></div>
+          <div class="menu-item"><span class="name">Raisin Bread</span><span class="price">R15</span></div>
+          <div class="menu-item"><span class="name">Cream Buns</span><span class="price">R18</span></div>
+          <div class="menu-item"><span class="name">Ring Donuts</span><span class="price">R8</span></div>
+          <div class="menu-item"><span class="name">Cream Donuts</span><span class="price">R9</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="menu-group">
+          <h3>Buns, Cakes &amp; Sweets</h3>
+          <div class="menu-item"><span class="name">Koeksisters</span><span class="price">R7</span></div>
+          <div class="menu-item"><span class="name">Yellow Bread</span><span class="price">R12</span></div>
+          <div class="menu-item"><span class="name">Cream Cakes</span><span class="price">R70</span></div>
+          <div class="menu-item"><span class="name">Black Forest Cake</span><span class="price">R80</span></div>
+          <div class="menu-item"><span class="name">Garlic Bread</span><span class="price">R20</span></div>
+          <div class="menu-item"><span class="name">Garlic Buns, 6 pack</span><span class="price">R20</span></div>
+          <div class="menu-item"><span class="name">School Buns, 6 pack</span><span class="price">R8</span></div>
+          <div class="menu-item"><span class="name">Sweet Bread</span><span class="price">R8</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="menu-note">Prices subject to change. Ask at the counter about today's specials.</p>
+  </div>
+</section>
+
+<section class="takeaway" id="takeaway">
+  <div class="wrap">
+    <h2>Takeaway Menu</h2>
+    <p class="sub">Our bunny chows, sides, and combos — made to order at the counter.</p>
+    <div class="takeaway-grid">
+      <div>
+        <h3 class="sec-label">Bunny Menu</h3>
+        <div class="bunny-list">
+          <div class="bunny-item"><span class="bunny-num">1</span><span class="name">Chip Bread</span><span class="price">R12</span></div>
+          <div class="bunny-item"><span class="bunny-num">2</span><span class="name">Chip Bunny</span><span class="price">R14</span></div>
+          <div class="bunny-item"><span class="bunny-num">3</span><span class="name">Polony Bunny</span><span class="price">R17</span></div>
+          <div class="bunny-item"><span class="bunny-num">4</span><span class="name">Cheese Bunny</span><span class="price">R20</span></div>
+          <div class="bunny-item"><span class="bunny-num">5</span><span class="name">Vienna Bunny</span><span class="price">R24</span></div>
+          <div class="bunny-item"><span class="bunny-num">6</span><span class="name">Egg Bunny</span><span class="price">R24</span></div>
+          <div class="bunny-item"><span class="bunny-num">7</span><span class="name">Russian Bunny</span><span class="price">R30</span></div>
+          <div class="bunny-item"><span class="bunny-num">8</span><span class="name">Patty Bunny</span><span class="price">R35</span></div>
+          <div class="bunny-item"><span class="bunny-num">9</span><span class="name">Last Number Bunny (Full House)<span class="desc">Chips + Egg + Russian + Patty + Vienna + Cheese + Polony</span></span><span class="price">R45</span></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="sec-label">Sides &amp; More</h3>
+        <div class="side-group">
+          <h4>Chips</h4>
+          <div class="side-item"><span>Small</span><span class="price">R15</span></div>
+          <div class="side-item"><span>Medium</span><span class="price">R25</span></div>
+          <div class="side-item"><span>Large</span><span class="price">R40</span></div>
+          <div class="side-item"><span>Reavaya</span><span class="price">R12</span></div>
+          <div class="side-item"><span>Chips Crumbs</span><span class="price">R10</span></div>
+        </div>
+        <div class="side-group">
+          <h4>Fat Cakes</h4>
+          <div class="side-item"><span>Fat Cake, each</span><span class="price">R2</span></div>
+        </div>
+        <div class="side-group">
+          <h4>Combos</h4>
+          <div class="side-item"><span>Cheese Burger</span><span class="price">R25</span></div>
+          <div class="side-item"><span>Cheese Burger + Egg</span><span class="price">R30</span></div>
+        </div>
+        <div class="side-group">
+          <h4>Extras</h4>
+          <div class="side-item"><span>Cheese Slice</span><span class="price">R4</span></div>
+          <div class="side-item"><span>Polony Slice</span><span class="price">R2</span></div>
+          <div class="side-item"><span>Egg</span><span class="price">R4</span></div>
+          <div class="side-item"><span>Vienna</span><span class="price">R7</span></div>
+          <div class="side-item"><span>Russian</span><span class="price">R9</span></div>
+          <div class="side-item"><span>Patty</span><span class="price">R10</span></div>
+        </div>
+        <div class="side-group">
+          <h4>Tea / Coffee</h4>
+          <div class="side-item"><span>Regular</span><span class="price">R8</span></div>
+          <div class="side-item"><span>Special</span><span class="price">R10</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="combo-strip">
+      <h3>Combo Meals</h3>
+      <div class="combo-row">
+        <div class="combo-cell"><span class="combo-name">Small Chips + 6 Rolls</span><span class="combo-price">R25</span></div>
+        <div class="combo-cell"><span class="combo-name">Small Chips + 1 Russian</span><span class="combo-price">R35</span></div>
+        <div class="combo-cell"><span class="combo-name">Medium Chips + 6 Rolls</span><span class="combo-price">R25</span></div>
+        <div class="combo-cell"><span class="combo-name">Medium Chips + 1 Russian</span><span class="combo-price">R30</span></div>
+        <div class="combo-cell"><span class="combo-name">Large Chips + 6 Rolls<span class="tag">Best value</span></span><span class="combo-price">R50</span></div>
+        <div class="combo-cell"><span class="combo-name">Large Chips + 1 Russian</span><span class="combo-price">Ask in-store</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <h2>Visit Us</h2>
+      <div class="detail-row"><div class="label">Address</div><div class="value">69 James Street, Mid Ennerdale, Johannesburg</div></div>
+      <div class="detail-row"><div class="label">Hours</div><div class="value">Mon–Sat, 6:00 AM – 3:00 PM. Closed Sundays.</div></div>
+      <div class="detail-row"><div class="label">Phone</div><div class="value"><a href="tel:+27743684476">074 368 4476</a> / <a href="tel:+27703264269">070 326 4269</a></div></div>
+      <div class="detail-row"><div class="label">WhatsApp</div><div class="value"><a href="https://wa.me/27743684476" target="_blank" rel="noopener noreferrer">074 368 4476</a></div></div>
+      <div class="detail-row"><div class="label">Email</div><div class="value"><a href="mailto:giffordsfamilycakes@gmail.com">giffordsfamilycakes@gmail.com</a></div></div>
+    </div>
+    <div class="order-box" id="order">
+      <h3>Order Ahead</h3>
+      <p>Call or WhatsApp by 8:00 PM the night before and we'll hold your loaves, pastries, or cake behind the counter — no queuing required.</p>
+      <div class="btn-row" style="justify-content:flex-start;">
+        <a class="btn btn-primary" href="tel:0743684476">Call 074 368 4476</a>
+        <a class="btn btn-ghost" href="https://wa.me/27743684476" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+      </div>
+      <p style="margin:14px 0 0;font-size:0.85rem;opacity:0.9;">Alt. number: <a href="tel:0703264269" style="text-decoration:underline;">070 326 4269</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div class="mark script">Gifford Family Bakery</div>
+    <p>&copy; 2026 Gifford Family Bakery, Mid Ennerdale. Est. 2017. Freshly made with love. Thank you for supporting local.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var toggle = document.querySelector('.menu-toggle');
+    var nav = document.getElementById('site-nav');
+    if (!toggle || !nav) return;
+    function setOpen(open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      nav.classList.toggle('open', open);
+    }
+    toggle.addEventListener('click', function () {
+      setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target && e.target.closest('a')) setOpen(false);
+    });
+    var headerCta = document.querySelector('.nav .cta');
+    if (headerCta) headerCta.addEventListener('click', function () { setOpen(false); });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 760) setOpen(false);
+    });
+  }());
+</script>
+</body>
+</html>
